@@ -1,0 +1,4 @@
+customtkinter
+pynput
+pypdf
+openpyxl
